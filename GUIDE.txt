@@ -1,0 +1,356 @@
+╔══════════════════════════════════════════════════════════════════╗
+║              BULK FILE ORGANIZER — COMPLETE GUIDE                ║
+║                    DAY 2 OF 60 PROJECTS                          ║
+║              Folder structure simplified! ✅                     ║
+╚══════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 QUICK SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  PROJECT NAME  : Bulk File Organizer
+  TOTAL FILES   : 10 files
+  TOTAL FOLDERS : 4 folders only (kept SIMPLE this time!)
+  MAIN RUN FILE : main.py
+  RUN COMMAND   : python main.py
+  PACKAGES NEEDED : NONE to run! (pytest only for tests)
+  TIME TO SETUP : 5 minutes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🗺️ FOLDER STRUCTURE — SIMPLE THIS TIME!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bahi, last time problem yeh thi keh files kaha jaani hain confusing tha.
+Is baar bilkul SEEDHA tareeka:
+
+bulk-file-organizer/              ← MAIN FOLDER (sab kuch isi ke andar)
+│
+├── src/                          ← FOLDER 1: Sirf yahan .py code files
+│   ├── __init__.py
+│   ├── scanner.py
+│   ├── categorizer.py
+│   ├── mover.py
+│   ├── reporter.py
+│   └── logger.py
+│
+├── tests/                        ← FOLDER 2: Sirf yahan test files
+│   ├── __init__.py
+│   └── test_organizer.py
+│
+├── config/                       ← FOLDER 3: Settings file
+│   └── categories.json
+│
+├── data/                         ← FOLDER 4: Sample files (testing ke liye)
+│   └── sample_files/
+│       └── (12 demo files already inside)
+│
+├── main.py                       ← MAIN FILE — yeh run karo
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── GUIDE.txt                     ← Yeh file
+
+
+💡 SIMPLE RULE:
+   - ".py" walli files       → src/ folder mein
+   - "test_" walli files     → tests/ folder mein
+   - ".json" settings files  → config/ folder mein
+   - Test/demo files         → data/ folder mein
+   - Baaki sab (.txt, .md)   → seedha MAIN folder mein
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 SETUP — STEP BY STEP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+════════════════════════════════════════
+STEP 1 — MAIN FOLDER BANAO
+════════════════════════════════════════
+
+Desktop par naya folder banao:
+  Naam:  bulk-file-organizer
+
+(Agar Day 1 wala folder "smart-todo-cli" tha, toh yeh bilkul
+ALAG NAYA folder hai — dono separate rakhna)
+
+✅ DONE: Empty folder Desktop par dikh raha hai.
+
+════════════════════════════════════════
+STEP 2 — VS CODE MEIN KHOLO
+════════════════════════════════════════
+
+VS Code → File → Open Folder → "bulk-file-organizer" select karo
+
+✅ DONE: VS Code left side mein "BULK-FILE-ORGANIZER" likha dikhega.
+
+════════════════════════════════════════
+STEP 3 — 4 FOLDERS BANAO
+════════════════════════════════════════
+
+Left panel mein, MAIN folder name par right-click → "New Folder"
+
+Yeh 4 folders banao (sirf yeh 4!):
+  [ ] src
+  [ ] tests
+  [ ] config
+  [ ] data
+
+Phir "data" folder ke ANDAR jaake ek aur folder banao:
+  [ ] sample_files   (data ke ANDAR)
+
+⚠️  Spelling exactly yehi rakhna — chote letters mein.
+
+✅ DONE: 4 folders + 1 sub-folder dikh rahe hain.
+
+════════════════════════════════════════
+STEP 4 — FILES BANAO HAR FOLDER MEIN
+════════════════════════════════════════
+
+🔵 "src" folder par right-click → New File:
+  [ ] __init__.py
+  [ ] scanner.py
+  [ ] categorizer.py
+  [ ] mover.py
+  [ ] reporter.py
+  [ ] logger.py
+
+🟢 "tests" folder par right-click → New File:
+  [ ] __init__.py
+  [ ] test_organizer.py
+
+🟡 "config" folder par right-click → New File:
+  [ ] categories.json
+
+⚪ MAIN folder (bulk-file-organizer) par right-click → New File:
+  [ ] main.py
+  [ ] requirements.txt
+  [ ] .gitignore
+  [ ] README.md
+  [ ] GUIDE.txt
+
+⚠️  ".gitignore" ka naam DOT (.) se shuru hota hai — bilkul
+    waisa hi type karna.
+
+✅ DONE: Total 15 files ban gaye sab folders mein.
+
+════════════════════════════════════════
+STEP 5 — CODE COPY-PASTE KARO
+════════════════════════════════════════
+
+Har file ke liye:
+  1. File par click karo (VS Code left panel mein)
+  2. File khulegi right side mein
+  3. Ctrl+A dabao (sab select)
+  4. Delete dabao (sab clear)
+  5. Maine diya hua code copy karo
+  6. Paste karo (Ctrl+V)
+  7. Save karo (Ctrl+S)
+
+Order:
+  [ ] src/__init__.py        — 1 line comment
+  [ ] src/logger.py
+  [ ] src/scanner.py
+  [ ] src/categorizer.py
+  [ ] src/mover.py
+  [ ] src/reporter.py
+  [ ] config/categories.json
+  [ ] main.py
+  [ ] tests/__init__.py      — 1 line comment
+  [ ] tests/test_organizer.py
+  [ ] requirements.txt
+  [ ] .gitignore
+  [ ] README.md
+
+✅ DONE: Sab files mein code hai, sab saved hain.
+
+⚠️  NOTE: data/sample_files/ folder ke andar 12 dummy files
+   already provided hain (vacation_photo.jpg, song.mp3, etc.)
+   Yeh sirf TESTING ke liye hain — empty files hain, koi
+   real data nahi hai inmein. Agar nahi mile to khud bana lena:
+   Right-click sample_files → New File → naam: test1.jpg
+   (bas naam matter karta hai, content khali ho sakta hai)
+
+════════════════════════════════════════
+STEP 6 — TERMINAL KHOLO
+════════════════════════════════════════
+
+Ctrl + ` (backtick key) dabao
+
+Terminal mein path dikhega:
+  .../Desktop/bulk-file-organizer>
+
+✅ DONE: Terminal khul gaya, sahi folder mein hai.
+
+════════════════════════════════════════
+STEP 7 — APP CHALAO! 🎉
+════════════════════════════════════════
+
+Terminal mein type karo:
+
+  python main.py
+
+(Agar "python" kaam na kare, "python3" try karo)
+
+MENU AYEGA:
+  [1]  📁  Organize a folder
+  [2]  🔄  Undo last organize
+  [0]  👋  Exit
+
+TEST KARNE KE LIYE:
+  1 type karo → Enter
+  Folder path: data/sample_files
+  → Enter
+
+Yeh "data/sample_files" ko organize karega — wahan 12 demo
+files hain (images, videos, code, etc.)
+
+App pehle DRY RUN dikhayega (preview, kuch move nahi hoga).
+Phir poochega "Move files now?" → "yes" type karo agar
+actually organize karna hai.
+
+✅ DONE: Files categorized folders mein chali gayi! 🎉
+   (Images/, Documents/, Audio/, etc. ban jayenge)
+
+UNDO KARNA HO TO:
+  App phir se chalao → option 2 choose karo → "yes"
+  Sab files wapas original jagah chali jayengi.
+
+════════════════════════════════════════
+STEP 8 — TESTS CHALAO
+════════════════════════════════════════
+
+Pehle pytest install karo (agar nahi hai):
+
+  pip install pytest
+
+Phir tests chalao:
+
+  python -m pytest tests/ -v
+
+✅ DONE: "25 passed" green mein dikhega.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📤 GITHUB PAR UPLOAD KARO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+════════════════════════════════════════
+GITHUB STEP 1 — NAYA REPO BANAO
+════════════════════════════════════════
+
+  1. github.com/new par jao
+  2. Repository name:  bulk-file-organizer
+  3. Description:
+     "Automatically organize messy folders by file type | Day 2/60"
+  4. Public select karo
+  5. ❌ "Add README" — TICK MAT KARNA (already hai)
+  6. "Create repository" click karo
+
+✅ DONE: Empty repo page mil gaya, URL copy kar lo.
+
+════════════════════════════════════════
+GITHUB STEP 2 — UPLOAD COMMANDS
+════════════════════════════════════════
+
+VS Code terminal mein, ONE BY ONE chalao:
+
+  git init
+  → Git tracking start karta hai (sirf 1 dafa)
+
+  git add .
+  → Sab files ready karta hai upload ke liye
+
+  git commit -m "Day 2: Bulk File Organizer - initial commit"
+  → Code ka snapshot save karta hai
+
+  git branch -M main
+  → Branch ka naam "main" set karta hai
+
+  git remote add origin https://github.com/YOUR_USERNAME/bulk-file-organizer.git
+  → ⚠️ YOUR_USERNAME apna GitHub username likhna!
+  → GitHub se connect karta hai
+
+  git push -u origin main
+  → Sab files GitHub par upload! 🚀
+
+✅ DONE: GitHub refresh karo — sab files dikh rahi hain!
+
+════════════════════════════════════════
+GITHUB STEP 3 — TOPICS ADD KARO
+════════════════════════════════════════
+
+Repo page par ⚙️ gear icon (About section ke pass) click karo.
+Topics mein yeh add karo:
+
+  python
+  automation
+  file-management
+  cli
+  productivity
+  python-project
+  organizer
+  portfolio
+
+Save changes click karo.
+
+✅ DONE: Colored tags dikh rahe hain repo ke neeche.
+
+════════════════════════════════════════
+ROZANA UPDATE COMMANDS (agle din se)
+════════════════════════════════════════
+
+  git add .
+  git commit -m "Update: kya change kiya likho"
+  git push
+
+Bas 3 commands, har baar.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ FINAL CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SETUP:
+  [ ] 4 folders bane: src, tests, config, data
+  [ ] data ke andar sample_files folder bana
+  [ ] 15 files bane sahi jagah par
+  [ ] Sab code copy-paste ho gaya aur saved hai
+
+RUN:
+  [ ] python main.py chal raha hai
+  [ ] Menu dikh raha hai
+  [ ] sample_files organize ho gaye (dry run + real)
+  [ ] Undo bhi try kiya
+  [ ] python -m pytest tests/ -v → 25 passed
+
+GITHUB:
+  [ ] Repo bana github.com par
+  [ ] git init, add, commit, push — sab ho gaya
+  [ ] Files GitHub par dikh rahi hain
+  [ ] Topics add ho gaye
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 MUBARAK HO! DAY 2 COMPLETE!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2 down. 58 to go. 💪
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🆘 COMMON ERRORS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ERROR: "No module named 'src'"
+FIX: Terminal mein "bulk-file-organizer" folder mein ho,
+     "src" folder ke andar NAHI. Yahan se: python main.py
+
+ERROR: "Categories config not found"
+FIX: config/categories.json file check karo — naam aur
+     location exactly sahi hona chahiye.
+
+ERROR: Folder path nahi mil raha
+FIX: Full path do, jaise:
+     Windows: C:\Users\YourName\Downloads
+     Mac/Linux: /home/yourname/Downloads
+     Quotes (" ya ') hata dena agar copy-paste kiya hai.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

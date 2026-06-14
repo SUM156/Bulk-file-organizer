@@ -1,0 +1,12 @@
+# ============================================================
+# Bulk File Organizer — requirements.txt
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+# Testing framework
+pytest==8.2.0          # Runs all unit tests
+
+# ✅ GOOD NEWS: This project uses ONLY Python built-in modules!
+#    (os, shutil, pathlib, json, logging)
+#    No extra installation needed to RUN the app.
+#    pytest is only needed to run the TESTS.
